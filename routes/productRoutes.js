@@ -3,9 +3,9 @@ const router = express.Router();
 const productController = require("../controllers/productController")
 
 
-router.get("/",productController.getProducts)
+router.get("/",productController.getAllProducts)
 
-router.post("/",productController.createProduct)
+router.post("/",productController.addProduct)
 
 router.get("/:id",productController.getProductById)
 

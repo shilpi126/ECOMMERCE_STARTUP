@@ -1,9 +1,9 @@
-const getProducts = (req,res)=>{
+const getAllProducts = (req,res)=>{
 res.send("Fetching all products")
 }
 
 
-const createProduct = (req,res)=>{
+const addProduct = (req,res)=>{
 res.send("Adding a new product")
 }
 
@@ -15,7 +15,7 @@ res.send(`Fetching product with ID :${id}`)
 
 
 module.exports ={
-    getProducts,
-    createProduct,
+    getAllProducts,
+    addProduct,
     getProductById
 }
